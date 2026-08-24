@@ -4,7 +4,5 @@ go 1.16
 
 require (
 	github.com/Microsoft/go-winio v0.4.15 // indirect
-	github.com/gorilla/websocket v1.4.2 // indirect
-	github.com/smartystreets/goconvey v1.6.4 // indirect
 	nanomsg.org/go-mangos v1.4.0
 )
